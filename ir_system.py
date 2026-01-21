@@ -10,7 +10,7 @@ A complete IR system implementing:
 6. Query Expansion
 7. System Evaluation
 
-Author: IR Course Project
+Author: Erfan Manouchehri
 """
 
 import os
