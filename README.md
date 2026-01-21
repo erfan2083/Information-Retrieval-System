@@ -406,4 +406,4 @@ ir_project/
 ---
 
 ## Author
-Information Retrieval Course Project Implementation
+Erfan Manouchehri
