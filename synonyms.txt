@@ -1,0 +1,10 @@
+weather:climate,temperature,sunny,rainy
+book:reading,story,novel,literature
+food:meal,eat,nutrition,diet
+music:song,melody,tune,sound
+travel:trip,journey,visit,explore
+animal:pet,creature,wildlife
+internet:online,web,digital
+learn:study,education,knowledge
+happy:joy,enjoy,fun,pleasure
+people:person,human,individual
